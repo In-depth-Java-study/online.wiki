@@ -149,7 +149,7 @@ public class MemoryVisibilityExample {
 
 
 ```java
-public class VolatileBankTransferExample {
+public class VolatileAtomicityProblemExample {
     static class BankAccount {
         volatile int balance = 0;
 
@@ -203,7 +203,7 @@ public class VolatileBankTransferExample {
 아래는 공유 객체 `SharedData` 두 변수가 항상 특정 조건을 만족하도록 일관된 상태를 유지해야 하는 예제입니다. `update` 메서드는 `a`와 `b`를 동일한 값으로 업데이트합니다. 그러나 `volatile`은 두 변수 간의 일관성을 보장하지 않습니다. 따라서 스레드 t2가 `isConsistent` 메서드를 호출할 때 `a`와 `b`가 일치하지 않는 상태를 발견할 수 있습니다.
 
 ```java
-public class VolatileStateExample {
+public class VolatileMultipleStateInconsistencyProblemExample {
     static class SharedData {
         volatile int a = 0;
         volatile int b = 0;
