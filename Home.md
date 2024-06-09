@@ -7,6 +7,5 @@ Welcome to the online wiki!
 - [volatile은 왜 사용 하는 것일까? @김유철](https://github.com/In-depth-Java-study/online/wiki/week01-유철)
 - [@이병성](https://github.com/In-depth-Java-study/online/wiki/week01-병성)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week01-서윤)
-- [@kanee](https://github.com/In-depth-Java-study/online/wiki/week01-kanee)
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week01-석원)
 - [@주영](https://github.com/In-depth-Java-study/online/wiki/week01-주영)
