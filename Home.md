@@ -8,4 +8,4 @@ Welcome to the online wiki!
 - [@이병성](https://github.com/In-depth-Java-study/online/wiki/week01-병성)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week01-서윤)
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week01-석원)
-- [@주영](https://github.com/In-depth-Java-study/online/wiki/week01-주영)
+- [volatile 키워드 조사 @주영](https://pulpul8282.tistory.com/373)
