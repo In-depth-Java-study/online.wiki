@@ -6,6 +6,6 @@ Welcome to the online wiki!
 # 1주차
 - [volatile은 왜 사용 하는 것일까? @김유철](https://github.com/In-depth-Java-study/online/wiki/week01-유철)
 - [@이병성](https://github.com/In-depth-Java-study/online/wiki/week01-병성)
-- [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week01-서윤)
+- [Java Stream 소개와 주요 개념 @장서윤](https://github.com/In-depth-Java-study/online/wiki/week01-서윤)
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week01-석원)
 - [volatile 키워드 조사 @주영](https://pulpul8282.tistory.com/373)
