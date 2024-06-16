@@ -9,3 +9,12 @@ Welcome to the online wiki!
 - [Java Stream 소개와 주요 개념 @장서윤](https://github.com/In-depth-Java-study/online/wiki/week01-서윤)
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week01-석원)
 - [volatile 키워드 조사 @주영](https://pulpul8282.tistory.com/373)
+
+
+
+# 1주차
+- [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week02-서윤)
+- [@공석원](https://github.com/In-depth-Java-study/online/wiki/week02-석원)
+- [@주영](https://github.com/In-depth-Java-study/online/wiki/week02-주영)
+- [Reflection @김유철](https://github.com/In-depth-Java-study/online/wiki/week02-유철)
+
