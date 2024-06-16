@@ -12,7 +12,7 @@ Welcome to the online wiki!
 
 
 
-# 1주차
+# 2주차
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week02-서윤)
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week02-석원)
 - [@주영](https://github.com/In-depth-Java-study/online/wiki/week02-주영)
