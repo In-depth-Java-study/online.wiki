@@ -15,6 +15,6 @@ Welcome to the online wiki!
 # 2주차
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week02-서윤)
 - [멀티 모듈 실무 도입기 @공석원](https://github.com/In-depth-Java-study/online/wiki/week02-석원)
-- [@주영](https://github.com/In-depth-Java-study/online/wiki/week02-주영)
+- [이기종 시스템 연계 트러블 슈팅 @주영](https://pulpul8282.tistory.com/374)
 - [Reflection @김유철](https://github.com/In-depth-Java-study/online/wiki/week02-유철)
 
