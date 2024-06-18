@@ -288,7 +288,7 @@ class ReflectionSerializationExample {
       - 적절한 사용 사례를 언급하며 Reflection을 사용해야 하는 상황과 그렇지 않은 상황을 구분하여 표현하지 않음
       - Reflection의 위험성을 언급하지 않고, 단순히 "private final 필드를 수정할 수 있다"는 식으로 언급한 것은 Reflection의 잠재적 위험에 대한 인식이 부족하다는 인상을 줄 수 있음.
     - 좋은 답변 예시
-      - 지원자: "네, Reflection은 자바에서 클래스, 메소드, 필드의 런타임 검사와 수정을 가능하게 하는 강력한 도구입니다. private final 필드를 수정하거나 메소드를 동적으로 호출하는 데 사용될 수 있지만, 잠재적인 보안 위험과 성능 부하로 인해 신중하게 사용해야 합니다. 실제로는 Spring과 같은 프레임워크에서 의존성 주입과 AOP(Aspect-Oriented Programming)과 같은 동적 동작이 필요한 경우에 Reflection이 자주 사용됩니다. 그러나 Reflection은 정적인 코드보다 느리게 동작하기에 불필요한 사용은 성능 저하를 초래할 수 있습니다. 따라서 잘쓰면 약, 잘못쓰면 독이될 수 있기에 마주할 수 있는 문제에 대해 깊이 생각해보고 사용을 해야합니다."
+      - 지원자: "네, Reflection은 자바에서 클래스, 메소드, 필드의 런타임 검사와 수정을 가능하게 하는 강력한 도구입니다. private final 필드를 수정하거나 메소드를 동적으로 호출하는 데 사용될 수 있지만, 잠재적인 보안 위험과 성능 부하로 인해 신중하게 사용해야 합니다. 실제로는 Spring과 같은 프레임워크에서 의존성 주입과 AOP(Aspect-Oriented Programming)과 같은 동적 동작이 필요한 경우에 Reflection이 자주 사용됩니다. 이렇게 적절한 상황에 사용하면 좋지만 문제점이 있기도 합니다. Reflection은 정적인 코드보다 느리게 동작하기에 불필요한 사용은 성능 저하를 초래할 수 있습니다. 따라서 잘쓰면 약, 잘못쓰면 독이될 수 있기에 마주할 수 있는 문제에 대해 깊이 생각해보고 사용을 해야합니다."
   - 안에 나오는 내용
     - **Introduction to Reflection**
       - Class, Method, Constructor, Nested, Sealed, Records
