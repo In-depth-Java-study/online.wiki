@@ -19,7 +19,7 @@ Welcome to the online wiki!
 # 3주차
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week03-석원)
 - [@주영](https://pulpul8282.tistory.com/374)
-- [Java I/O @김유철](https://app.gitbook.com/o/jln35V1W2jFzcYQE6sWV/s/-M7KQQ2ZLP5HVNbeQNZi/etc/java/java-i-o)
+- [Java I/O @김유철](https://foflzla12.gitbook.io/yoochul-kim/etc/java/java-i-o)
 - [@이병성](https://github.com/In-depth-Java-study/online/wiki/week03-병성)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week03-서윤)
 
