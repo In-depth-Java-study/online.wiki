@@ -18,7 +18,7 @@ Welcome to the online wiki!
 
 # 3주차
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week03-석원)
-- [@주영](https://pulpul8282.tistory.com/374)
+- [Java Raw 타입 사용은 지양하자 @주영](https://github.com/newcodingtest/-/blob/main/%EC%9D%B4%ED%8E%99%ED%8B%B0%EB%B8%8C_%EC%9E%90%EB%B0%94/ITEM%2026.%20row%20%ED%83%80%EC%9E%85%EC%9D%80%20%EC%82%AC%EC%9A%A9%ED%95%98%EC%A7%80%20%EB%A7%90%EB%9D%BC.md)
 - [Java I/O @김유철](https://foflzla12.gitbook.io/yoochul-kim/etc/java/java-i-o)
 - [@이병성](https://github.com/In-depth-Java-study/online/wiki/week03-병성)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week03-서윤)
