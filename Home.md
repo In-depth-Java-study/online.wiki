@@ -25,7 +25,7 @@ Welcome to the online wiki!
 
 # 4주차
 - [@공석원](https://github.com/In-depth-Java-study/online/wiki/week03-석원)
-- [@주영]()
+- [스핀락,뮤텍스,세마포어 @주영](https://github.com/newcodingtest/-/blob/main/%EA%B3%B5%EC%9C%A0%EC%9E%90%EC%9B%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%8F%99%EA%B8%B0%ED%99%94%20%EB%B0%A9%EB%B2%95/%EC%8A%A4%ED%95%80%EB%9D%BD_%EB%AE%A4%ED%85%8D%EC%8A%A4_%EC%84%B8%EB%A7%88%ED%8F%AC.md)
 - [@김유철]()
 - [@이병성](https://github.com/In-depth-Java-study/online/wiki/week03-병성)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week03-서윤)
