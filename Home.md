@@ -11,7 +11,6 @@ Welcome to the online wiki!
 - [volatile 키워드 조사 @주영](https://pulpul8282.tistory.com/373)
 
 # 2주차
-- [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week02-서윤)
 - [이기종 시스템 연계 트러블 슈팅 @주영](https://pulpul8282.tistory.com/374)
 - [Reflection @김유철](https://github.com/In-depth-Java-study/online/wiki/week02-유철)
 
