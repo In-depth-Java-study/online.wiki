@@ -1,3 +1,3 @@
 - [File I/O vs File NIO 성능 비교 ](https://foflzla12.gitbook.io/yoochul-kim/etc/java/io-vs-nio/file-io-vs-nio)
 - [버퍼 사이즈에 따른 영향](https://foflzla12.gitbook.io/yoochul-kim/etc/java/java-i-o/buffer)
-- [버퍼의 유형](https://app.gitbook.com/o/jln35V1W2jFzcYQE6sWV/s/-M7KQQ2ZLP5HVNbeQNZi/etc/java/java-i-o/direct-vs-indirect-vs-memory-mapped)
+- [버퍼의 유형](https://foflzla12.gitbook.io/yoochul-kim/etc/java/java-i-o/direct-vs-indirect-vs-memory-mapped)
