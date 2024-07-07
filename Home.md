@@ -24,6 +24,6 @@ Welcome to the online wiki!
 
 # 5주차
 - [@주영](https://github.com/In-depth-Java-study/online/wiki/week05-주영)
-- [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week05-서윤)
 - [@병성](https://github.com/In-depth-Java-study/online/wiki/week05-병성)
 - [Behaviour Driven Development (BDD) @김유철](https://foflzla12.gitbook.io/yoochul-kim/etc/bdd/msa-bdd)
+- [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week05-서윤)
