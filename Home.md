@@ -27,3 +27,10 @@ Welcome to the online wiki!
 - [@병성](https://github.com/In-depth-Java-study/online/wiki/week05-병성)
 - [Behaviour Driven Development (BDD) @김유철](https://foflzla12.gitbook.io/yoochul-kim/etc/bdd/msa-bdd)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week05-서윤)
+
+# 7주차
+- [@병성](https://github.com/In-depth-Java-study/online/wiki/week07-병성)
+- [실시간 스트리밍 로그 데이터 프로젝트 경험 @김유철](https://foflzla12.gitbook.io/yoochul-kim/undefined/undefined-1/undefined/2024-07-21)
+- [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week07-서윤)
+- [@주영](https://github.com/In-depth-Java-study/online/wiki/week07-주영)
+
