@@ -23,7 +23,7 @@ Welcome to the online wiki!
 - [스핀락,뮤텍스,세마포어 @주영](https://github.com/newcodingtest/-/blob/main/%EA%B3%B5%EC%9C%A0%EC%9E%90%EC%9B%90%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%8F%99%EA%B8%B0%ED%99%94%20%EB%B0%A9%EB%B2%95/%EC%8A%A4%ED%95%80%EB%9D%BD_%EB%AE%A4%ED%85%8D%EC%8A%A4_%EC%84%B8%EB%A7%88%ED%8F%AC.md)
 
 # 5주차
-- [@주영](https://github.com/In-depth-Java-study/online/wiki/week05-주영)
+- [CQRS에 관해서 @주영](https://pulpul8282.tistory.com/372)
 - [@병성](https://github.com/In-depth-Java-study/online/wiki/week05-병성)
 - [Behaviour Driven Development (BDD) @김유철](https://foflzla12.gitbook.io/yoochul-kim/etc/bdd/msa-bdd)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week05-서윤)
@@ -32,5 +32,5 @@ Welcome to the online wiki!
 - [@병성](https://github.com/In-depth-Java-study/online/wiki/week07-병성)
 - [실시간 스트리밍 로그 데이터 프로젝트 경험 @김유철](https://foflzla12.gitbook.io/yoochul-kim/undefined/undefined-1/undefined/2024-07-21)
 - [@장서윤](https://github.com/In-depth-Java-study/online/wiki/week07-서윤)
-- [@주영](https://github.com/In-depth-Java-study/online/wiki/week07-주영)
+- [커버링 인덱스 @주영](https://pulpul8282.tistory.com/378#comment18716772)
 
